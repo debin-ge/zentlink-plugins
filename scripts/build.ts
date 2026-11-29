@@ -1,6 +1,6 @@
 import { readRegistry } from "./lib/registry.ts";
 // Generates dist/: index.json for the list pages and plugins/<id>.json for the detail pages.
-import { appendFileSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { type PublishedIndex, resolvePlugin, summarize } from "./lib/listing.ts";
 import { createNpmClient } from "./lib/npm.ts";
@@ -65,11 +65,8 @@ const index: PublishedIndex = {
 writeFileSync(join(DIST, "index.json"), `${JSON.stringify(index, null, 2)}\n`);
 writeFileSync(join(DIST, ".nojekyll"), "");
 console.log(`dist/index.json: ${index.plugins.length} plugin(s), ${skipped.length} skipped`);
-// An empty result is successful isolation, but must not replace the live directory.
-if (process.env.GITHUB_OUTPUT) {
-  appendFileSync(process.env.GITHUB_OUTPUT, `publish=${index.plugins.length > 0}\n`);
-}
-if (!index.plugins.length) console.warn("No plugins resolved; skipping publication and preserving the live registry.");
+// An empty registry still publishes, so clients get a valid empty index instead of an error.
+if (!index.plugins.length) console.warn(`${process.env.GITHUB_ACTIONS ? "::warning::" : ""}No plugins resolved; publishing an empty registry.`);
 
 async function mapLimit<T, R>(
   items: T[],

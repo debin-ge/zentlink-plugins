@@ -257,8 +257,8 @@ the pin, under `--plugin-path` (or the shorthand path) for a monorepo.
 
 Online validation checks records against their pinned artifacts. Registry-wide online
 validation and publication warn and skip broken plugins, including malformed records
-and unreadable overviews. If every plugin is skipped, the workflow skips upload and deployment,
-preserving the live directory. Shared registry configuration errors still fail the run.
+and unreadable overviews. If every plugin is skipped, the workflow publishes an empty
+directory. Shared registry configuration errors still fail the run.
 `--changed` limits online checks to committed record and overview changes since
 the merge base of `origin/main` and `HEAD`; `--base <ref>` selects another base:
 
@@ -287,8 +287,8 @@ characters; workflows retain the full diff artifact.
 `dist/index.json` and `dist/plugins/<owner>/<slug>.json` conform to PROTOCOL.md.
 A record whose pinned source cannot be fetched or resolved is left out of that
 publish and logged as `Skipped <id>: <reason>`; the other plugins still deploy.
-When no record resolves, the build succeeds and tells the workflow to skip
-upload and deployment, preserving the live directory.
+When no record resolves, the build still succeeds and publishes an empty
+`index.json`, so clients see an empty catalog rather than an unreachable registry.
 `REGISTRY_URL` controls the advertised registry base. `INSTALLS_URL` defaults to
 `https://zentic.sh/api/plugins/installs`; an unavailable counter omits `installs`.
 Counts are advisory install requests, including git artifacts. No npm downloads

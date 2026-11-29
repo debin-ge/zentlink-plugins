@@ -221,14 +221,12 @@ test("build publishes the other plugins when one pinned source cannot be fetched
   writeFileSync(join(f.registry, "plugins/acme/missing.json"), JSON.stringify(missing));
   const env = {
     ...f.env,
-    GITHUB_OUTPUT: join(f.registry, "build-output"),
     GIT_CONFIG_COUNT: "2",
     GIT_CONFIG_KEY_1: `url.file://${join(f.remote, "..", "missing")}.insteadOf`,
     GIT_CONFIG_VALUE_1: "https://github.com/acme/missing.git",
   };
   const build = spawnSync(process.execPath, ["scripts/build.ts"], { cwd: f.registry, env, encoding: "utf8" });
   assert.equal(build.status, 0, build.stderr);
-  assert.equal(readFileSync(env.GITHUB_OUTPUT, "utf8"), "publish=true\n");
   assert.match(build.stderr, /Skipped acme\/missing: .*acme\/missing\.git/);
   assert.match(build.stdout, /1 plugin\(s\), 1 skipped/);
   assert.equal(existsSync(join(f.registry, "dist/plugins/acme/missing.json")), false);
@@ -237,12 +235,12 @@ test("build publishes the other plugins when one pinned source cannot be fetched
   const index = JSON.parse(readFileSync(join(f.registry, "dist/index.json"), "utf8"));
   assert.deepEqual(index.plugins.map((plugin: { id: string }) => plugin.id), ["acme/fixture"]);
 
-  // Even when the last plugin fails, report the skip and produce a valid index.
+  // Even when the last plugin fails, report the skip and publish a valid empty index.
   rmSync(f.recordPath);
   const empty = spawnSync(process.execPath, ["scripts/build.ts"], { cwd: f.registry, env, encoding: "utf8" });
   assert.equal(empty.status, 0, empty.stderr);
-  assert.equal(readFileSync(env.GITHUB_OUTPUT, "utf8"), "publish=true\npublish=false\n");
   assert.match(empty.stderr, /Skipped acme\/missing/);
+  assert.match(empty.stderr, /publishing an empty registry/);
   assert.deepEqual(JSON.parse(readFileSync(join(f.registry, "dist/index.json"), "utf8")).plugins, []);
 });
 

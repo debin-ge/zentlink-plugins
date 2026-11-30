@@ -2,14 +2,15 @@
 
 All additions and updates reach `main` through pull requests. Hand-edited pull
 requests are accepted, including edits to existing records. Merging approves the
-pinned artifact; publishing serves only records already on `main`.
+pinned artifact; publishing serves only records already on `main`. The public
+registry at `plugins.zentic.sh` is built and served by the `plugins` profile of
+`zentic-deploy`, which rebuilds from `main` every 6 hours.
 
 | Workflow | Trigger | Work |
 | --- | --- | --- |
 | `submit.yml` | Issue opened, edited, reopened or labeled; recovery at :07/:37 UTC; manual | Open a PR with submission details for review. |
 | `bump.yml` | 05:17 and 17:17 UTC; manual | Propose new npm versions. Git updates are manual. |
 | `validate.yml` | PRs and pushes to main | Test the registry and validate completed records. |
-| `publish.yml` | Relevant main changes; daily; manual | Publish approved pinned records. |
 
 Intake parses the source and carries author-supplied references and categories into
 `submissions/<issue>.json`. It does not download plugins, require Git tags, verify
@@ -50,7 +51,6 @@ Published asset URLs still use jsDelivr for npm and raw GitHub URLs for Git.
 - Creation workflows create their `submission` or `bump` label and `needs-maintainer` idempotently. No manual label bootstrap is needed; a manual run provisions them before the first submission.
 - Install the `zentic-bot` App on `debin-ge/zentic-plugins`. Main branch protection must allow that App to merge.
 - Require pull requests for main. Configure CODEOWNERS review for protected paths if desired; the file alone does not enable branch protection.
-- Enable GitHub Pages with GitHub Actions as its source.
 
 ## Reviewer
 

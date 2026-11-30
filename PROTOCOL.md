@@ -122,8 +122,10 @@ GitHub Pages sends `Cache-Control: max-age=600`, so a new pin can take up to
 a credential. Host a private registry where you can check the `Authorization`
 header.
 
-This repository publishes the public registry the same way: `npm run build` writes
-the documents to `dist/`, and `.github/workflows/publish.yml` deploys them.
+This repository's `npm run build` writes the documents to `dist/`. The public
+registry at `plugins.zentic.sh` serves that output from a host of its own: the
+`plugins` profile of `zentic-deploy` rebuilds it from `main` every 6 hours and
+serves it with Caddy.
 
 ### Any static host
 

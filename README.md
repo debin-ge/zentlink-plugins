@@ -296,5 +296,8 @@ are queried.
 
 Workflows create their labels using the default `GITHUB_TOKEN`.
 Submission intake leaves artifact validation to review; npm bumps include validation details. [BOTS.md](BOTS.md) lists repository setup requirements and the
-optional token override. Configure the public `plugins.zentic.sh` Worker route to
-front the documents when install counting is wanted.
+optional token override.
+
+`plugins.zentic.sh` serves the build output from a server: the `plugins` profile of
+`zentic-deploy` rebuilds from `main` every 6 hours, and restarting its
+`plugins-builder` container rebuilds at once. No GitHub Pages deployment is needed.

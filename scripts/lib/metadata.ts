@@ -25,7 +25,7 @@ export function resolveMetadata(files: ArtifactFiles, record: PluginRecord, pack
 }
 
 function readMetadata(text: string | null, record: PluginRecord, base: string, packageDescription?: string): PluginMetadata {
-  if (text === null) throw new AuthorError("The package does not contain zentic-plugin.json. Include the manifest and publish a new release.");
+  if (text === null) throw new AuthorError("The package does not contain zentic-plugin.json (or paseo-plugin.json). Include the manifest and publish a new release.");
   let manifest: Record<string, unknown>;
   try {
     const raw: unknown = JSON.parse(text);

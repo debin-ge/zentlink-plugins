@@ -28,7 +28,7 @@ export async function pinRecord(
   const { manifest } = await readArtifactFiles(client, artifact);
   if (manifest === null) {
     throw new AuthorError(
-      `${doc.name}@${doc.version} does not ship zentic-plugin.json. Include it at the package root and publish a new version.`,
+      `${doc.name}@${doc.version} does not ship zentic-plugin.json (or paseo-plugin.json). Include it at the package root and publish a new version.`,
     );
   }
   try { JSON.parse(manifest); }

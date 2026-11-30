@@ -7,6 +7,7 @@ import type { PluginRecord } from "./record.ts";
 import { parseArtifact } from "./record.ts";
 import { deriveId } from "./id.ts";
 import { parseSubmissionSource } from "./submission-source.ts";
+import { readFirstManifestSync } from "./manifest-files.ts";
 import { recordTime } from "./dates.ts";
 
 export function withGitArtifact<T>(record: Pick<PluginRecord, "artifact">, consume: (directory: string) => T): T {
@@ -49,8 +50,8 @@ function withCheckout<T>(
     const plugin = realpathSync(path);
     if (relative(directory, plugin).startsWith(".."))
       throw new AuthorError("The plugin directory points outside the repository. Replace the directory link with the plugin files and publish a new release.");
-    const manifest = readOptional(plugin, "zentic-plugin.json");
-    if (manifest === null) throw new AuthorError("The release does not contain zentic-plugin.json in the plugin directory. Add the manifest and publish a new release, or correct the folder in Source.");
+    const manifest = readFirstManifestSync((name) => readOptional(plugin, name));
+    if (manifest === null) throw new AuthorError("The release does not contain zentic-plugin.json (or paseo-plugin.json) in the plugin directory. Add the manifest and publish a new release, or correct the folder in Source.");
     try { JSON.parse(manifest); }
     catch { throw new AuthorError("zentic-plugin.json is not valid JSON. Fix the file and publish a new release."); }
     return consume(plugin);

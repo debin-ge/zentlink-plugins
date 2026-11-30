@@ -386,3 +386,30 @@ for (const failure of ["malformed record", "invalid record", "mismatched id", "u
     assert.deepEqual(index.featured, ["acme/fixture"]);
   });
 }
+
+test("a plugin that ships only paseo-plugin.json is pinned and published", (t) => {
+  const f = fixture(t);
+  f.git("mv", "zentic-plugin.json", "paseo-plugin.json");
+  f.git("commit", "-qm", "upstream Paseo manifest");
+  const commit = f.git("rev-parse", "HEAD");
+  const added = f.add("--commit", commit);
+  assert.equal(added.status, 0, added.stderr);
+  const build = spawnSync(process.execPath, ["scripts/build.ts"], { cwd: f.registry, env: f.env, encoding: "utf8" });
+  assert.equal(build.status, 0, build.stderr);
+  assert.match(build.stdout, /1 plugin\(s\), 0 skipped/);
+  const detail = JSON.parse(readFileSync(join(f.registry, "dist/plugins/acme/fixture.json"), "utf8"));
+  assert.equal(detail.name, "Example");
+});
+
+test("zentic-plugin.json wins over paseo-plugin.json", (t) => {
+  const f = fixture(t);
+  writeFileSync(join(f.plugin, "paseo-plugin.json"), '{"id":"example","name":"Upstream","description":"Old"}');
+  f.git("add", ".");
+  f.git("commit", "-qm", "both manifests");
+  const commit = f.git("rev-parse", "HEAD");
+  assert.equal(f.add("--commit", commit).status, 0);
+  const build = spawnSync(process.execPath, ["scripts/build.ts"], { cwd: f.registry, env: f.env, encoding: "utf8" });
+  assert.equal(build.status, 0, build.stderr);
+  const detail = JSON.parse(readFileSync(join(f.registry, "dist/plugins/acme/fixture.json"), "utf8"));
+  assert.equal(detail.name, "Example");
+});

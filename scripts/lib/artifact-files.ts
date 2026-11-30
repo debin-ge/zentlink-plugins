@@ -2,6 +2,7 @@ import { AuthorError } from "./problems.ts";
 import { readdirSync } from "node:fs";
 import { overviewTranslationFiles } from "./translations.ts";
 import { readOptional, withGitArtifact } from "./git-artifact.ts";
+import { readFirstManifest, readFirstManifestSync } from "./manifest-files.ts";
 import { type NpmClient, resolveVersion } from "./npm.ts";
 import type { PluginRecord } from "./record.ts";
 
@@ -18,7 +19,7 @@ export async function readArtifactFiles(
 ): Promise<ArtifactFiles> {
   if (artifact.kind === "git") {
     return withGitArtifact({ artifact }, (directory) => ({
-      manifest: readOptional(directory, "zentic-plugin.json"),
+      manifest: readFirstManifestSync((name) => readOptional(directory, name)),
       overview: readOptional(directory, "OVERVIEW.md"),
       ...localizedOverviews(readdirSync(directory), (path) => readOptional(directory, path)),
     }));
@@ -28,7 +29,7 @@ export async function readArtifactFiles(
     throw new Error(`${artifact.package}@${artifact.version} integrity on npm differs from the pinned record`);
   }
   const [manifest, overview] = await Promise.all([
-    client.file(artifact.package, artifact.version, "zentic-plugin.json"),
+    readFirstManifest((name) => client.file(artifact.package, artifact.version, name)),
     client.file(artifact.package, artifact.version, "OVERVIEW.md"),
   ]);
   const translatedFiles = overviewTranslationFiles(await client.files(artifact.package, artifact.version));

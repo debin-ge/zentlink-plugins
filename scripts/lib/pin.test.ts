@@ -43,14 +43,21 @@ test("a bump moves the review time and keeps the submission and first listing ti
   assert.equal(bumped.reviewedAt, "2026-10-14T05:17:03Z");
 });
 
-test("a release that ships only paseo-plugin.json is an author error, so bump skips it", async () => {
+test("a release that ships only paseo-plugin.json is accepted through the Paseo fallback", async () => {
   const legacy: NpmClient = {
     ...client,
     async file(_name, _version, path) { return path === "paseo-plugin.json" ? "{}" : null; },
   };
   const listed = await pinRecord(client, { id: "example", package: "@acme/zentic-example", categories: ["utils"] }, { version: "1.0.0" });
+  const bumped = await repinRecord(legacy, listed, "1.1.0");
+  assert.equal(bumped.artifact.kind === "npm" && bumped.artifact.version, "1.1.0");
+});
+
+test("a release with no manifest is an author error, so bump skips it", async () => {
+  const bare: NpmClient = { ...client, async file() { return null; } };
+  const listed = await pinRecord(client, { id: "example", package: "@acme/zentic-example", categories: ["utils"] }, { version: "1.0.0" });
   await assert.rejects(
-    repinRecord(legacy, listed, "1.1.0"),
+    repinRecord(bare, listed, "1.1.0"),
     (error: Error) => error instanceof AuthorError && /does not ship zentic-plugin\.json/.test(error.message),
   );
 });

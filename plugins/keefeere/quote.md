@@ -7,14 +7,14 @@ Quote lets you respond to part of an agent's answer. Select text in a chat and a
 
 ## What a side chat shares
 
-A side chat is a new child agent in the same workspace, with the same provider, model, mode and thinking level, under the provider's normal permissions. Paseo cannot fork a conversation, so the plugin sends the child your selected text, your question and the recent conversation from the main chat, shortened to a size budget. The child is told not to change files or run state-changing commands unless you ask it to.
+A side chat is a new child agent in the same workspace, with the same provider, model, mode and thinking level, under the provider's normal permissions. Zentlink cannot fork a conversation, so the plugin sends the child your selected text, your question and the recent conversation from the main chat, shortened to a size budget. The child is told not to change files or run state-changing commands unless you ask it to.
 
 ## Limits
 
 - Desktop and web only. iOS and Android use the system selection menu, which a plugin cannot extend.
-- Paseo has no plugin API for the message box, so the plugin relies on the app's DOM markup. A later Paseo release can break it.
+- Zentlink has no plugin API for the message box, so the plugin relies on the app's DOM markup. A later Zentlink release can break it.
 - With **Default send** set to queue, a reply sent while the agent runs waits inside the plugin and is lost if the app reloads first.
 
-Requires Paseo 0.10.1 or later. The plugin is app-side only and has no daemon code.
+Requires Zentlink 0.10.1 or later. The plugin is app-side only and has no daemon code.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/quote).*

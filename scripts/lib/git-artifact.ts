@@ -20,7 +20,7 @@ function withCheckout<T>(
   artifact: { remote: string; commit: string; pluginPath?: string; tag?: string },
   consume: (directory: string) => T,
 ): T {
-  const directory = mkdtempSync(join(tmpdir(), "zentic-registry-"));
+  const directory = mkdtempSync(join(tmpdir(), "zentlink-registry-"));
   try {
     run("git", [
       "clone",
@@ -51,9 +51,9 @@ function withCheckout<T>(
     if (relative(directory, plugin).startsWith(".."))
       throw new AuthorError("The plugin directory points outside the repository. Replace the directory link with the plugin files and publish a new release.");
     const manifest = readFirstManifestSync((name) => readOptional(plugin, name));
-    if (manifest === null) throw new AuthorError("The release does not contain zentic-plugin.json (or paseo-plugin.json) in the plugin directory. Add the manifest and publish a new release, or correct the folder in Source.");
+    if (manifest === null) throw new AuthorError("The release does not contain zentlink-plugin.json (or paseo-plugin.json) in the plugin directory. Add the manifest and publish a new release, or correct the folder in Source.");
     try { JSON.parse(manifest); }
-    catch { throw new AuthorError("zentic-plugin.json is not valid JSON. Fix the file and publish a new release."); }
+    catch { throw new AuthorError("zentlink-plugin.json is not valid JSON. Fix the file and publish a new release."); }
     return consume(plugin);
   } finally {
     rmSync(directory, { recursive: true, force: true });

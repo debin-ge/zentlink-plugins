@@ -1,4 +1,4 @@
-Review Deck is a review workspace for the changes an agent made in a Paseo workspace. You browse the Git diff by file and hunk, comment on exact lines, and send the collected comments back to an agent in that workspace. It requires Paseo 0.10.0 or later.
+Review Deck is a review workspace for the changes an agent made in a Zentlink workspace. You browse the Git diff by file and hunk, comment on exact lines, and send the collected comments back to an agent in that workspace. It requires Zentlink 0.10.0 or later.
 
 Submitting comments messages an existing agent in the workspace, and a workspace with no eligible agent keeps its comments queued without creating one. The agent reports an outcome for each comment, so check the resulting diff yourself. The plugin's own diff-editing action is rejecting a hunk or reverting a file, which applies a reverse patch to the working tree or index and is refused if the workspace no longer matches the snapshot you reviewed. It can also run a verification command suggested by an AI finding in a workspace terminal, but only after you confirm the exact command.
 

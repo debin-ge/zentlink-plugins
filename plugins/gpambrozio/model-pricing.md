@@ -13,6 +13,6 @@ Limits:
 - Prices are only as current as models.dev or OpenRouter, so confirm with the vendor before relying on one.
 - Only per-token prices appear, without cached input, batch discounts, image or audio pricing.
 - "Ollama" means Ollama Cloud, not models running on your machine.
-- Requires Paseo 0.11.0 or newer.
+- Requires Zentlink 0.11.0 or newer.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/model-pricing).*

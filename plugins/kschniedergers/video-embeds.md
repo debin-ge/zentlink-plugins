@@ -8,6 +8,6 @@ The plugin ships a skill file that tells agents to embed clips this way. Link it
 
 When a message is displayed, the daemon reads the file the message names, from an absolute path, a `~/` path or a path relative to the agent's working directory. A message from an agent can therefore cause any video file the daemon's user can read to be read and sent to the app. Only video files up to 30 MB are shown, and anything larger or unreadable shows "Video preview unavailable." The plugin writes nothing and makes no network requests.
 
-Requires Paseo 0.8.0 or later.
+Requires Zentlink 0.8.0 or later.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/video-embeds).*

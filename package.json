@@ -1,7 +1,7 @@
 {
-  "name": "@getzentic/plugins",
+  "name": "@getzentlink/plugins",
   "private": true,
-  "description": "The Zentic plugin registry: reviewed, pinned community plugins published to zentic.sh/plugins.",
+  "description": "The Zentlink plugin registry: reviewed, pinned community plugins published to zentic.sh/plugins.",
   "type": "module",
   "license": "MIT",
   "engines": {

@@ -4,8 +4,8 @@ Markdown Viewer adds a **Markdown** panel to every workspace for reading markdow
 
 ## Access
 
-A relative path is confined to the workspace directory. An absolute or `~/` path that you type is read from anywhere the daemon's user can read, but only markdown files are served. **Show in Finder** runs the platform's file opener on the file. Follow settings are saved locally in the Paseo home directory. The plugin makes no network requests.
+A relative path is confined to the workspace directory. An absolute or `~/` path that you type is read from anywhere the daemon's user can read, but only markdown files are served. **Show in Finder** runs the platform's file opener on the file. Follow settings are saved locally in the Zentlink home directory. The plugin makes no network requests.
 
-Requires Paseo 0.8.0 or later.
+Requires Zentlink 0.8.0 or later.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/paseo-markdown-viewer).*

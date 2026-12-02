@@ -11,8 +11,8 @@ Interactive Claude and Codex sessions receive tools to list their own active def
 Data and access:
 
 - Message text, settings and queue/label/timeline journals are stored on the daemon host.
-- Delivery uses a separate connection to your configured Paseo daemon, which passes the message to its target agent and selected provider. A **Deferral details** context attachment includes the trigger, queue time, scheduled time, usage reset when applicable, actual send time and elapsed/late duration.
+- Delivery uses a separate connection to your configured Zentlink daemon, which passes the message to its target agent and selected provider. A **Deferral details** context attachment includes the trigger, queue time, scheduled time, usage reset when applicable, actual send time and elapsed/late duration.
 - For a password-protected daemon, the plugin reads its authentication credentials to connect; it does not log or store them.
 - Copying a composer draft reads the app's draft storage on your device only when you ask for Defer.
 
-Requires Paseo 0.14.0 or newer. Delivery uses the daemon's own client library, so hosts that do not expose it cannot read provider usage or deliver messages.
+Requires Zentlink 0.14.0 or newer. Delivery uses the daemon's own client library, so hosts that do not expose it cannot read provider usage or deliver messages.

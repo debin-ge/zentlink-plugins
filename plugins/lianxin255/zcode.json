@@ -19,7 +19,7 @@
   "reviewedAt": "2026-10-20T03:04:39Z",
   "listing": {
     "name": "ZCode",
-    "description": "Use your installed ZCode agent in Paseo and view GLM Coding Plan usage.",
+    "description": "Use your installed ZCode agent in Zentlink and view GLM Coding Plan usage.",
     "media": [
       "https://raw.githubusercontent.com/lianxin255/paseo-plugin-zcode/d97fe7f711e9371d69ff620580e4b2888303d102/images/zcode-usage-card.png"
     ]

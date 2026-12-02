@@ -14,6 +14,6 @@ It runs a fixed list of read-only `bv` and tracker commands, without a shell, in
 - A project over 2,000 issues drops closed issues first.
 - Searching issues to attach to a prompt scans recently active workspaces, at most 4 that use Beads, and returns at most 8 issues.
 
-Requires Paseo 0.8.0 or later.
+Requires Zentlink 0.8.0 or later.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/beads-viewer).*

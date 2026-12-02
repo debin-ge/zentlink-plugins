@@ -1,4 +1,4 @@
-Adds a **Connectors** page to Paseo for managing MCP servers (Paseo's interface calls them connectors). You can add connectors from a gallery, see which ones are broken or need sign-in, and copy them between your AI apps. Requires Paseo 0.9.0 or later.
+Adds a **Connectors** page to Zentlink for managing MCP servers (Zentlink's interface calls them connectors). You can add connectors from a gallery, see which ones are broken or need sign-in, and copy them between your AI apps. Requires Zentlink 0.9.0 or later.
 
 It reads and writes the user-level MCP config of Claude, Codex, Kimi, and Grok, and project `.mcp.json` files. A backup is made before each config write, and you can preview changes before saving. Copying to your other AI apps never overwrites or removes an existing connector, but a connector that has a key saved in its config is copied with that key, and the preview says so. Secrets are masked by default, and you can choose to reveal them or include them when exporting.
 

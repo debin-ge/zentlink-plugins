@@ -1,6 +1,6 @@
 ### Source
 
-@acme/zentic-review
+@acme/zentlink-review
 
 ### Categories
 

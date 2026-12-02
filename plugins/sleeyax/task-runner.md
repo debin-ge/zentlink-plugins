@@ -6,6 +6,6 @@ Tasks run through your login shell, so your profile and rc files apply (this is 
 
 Nx targets that come from Nx plugins cannot be read from files. **Load inferred targets** in the panel runs the repository's own `node_modules/.bin/nx graph` to list them. It runs only when you select it, and the choice is remembered for that workspace.
 
-The plugin keeps your ten most recent tasks per workspace in a file in the Paseo data directory on the host. It makes no network requests of its own.
+The plugin keeps your ten most recent tasks per workspace in a file in the Zentlink data directory on the host. It makes no network requests of its own.
 
-It needs Paseo 0.15 or newer and a macOS or Linux host. Windows hosts show that they are not supported yet.
+It needs Zentlink 0.15 or newer and a macOS or Linux host. Windows hosts show that they are not supported yet.

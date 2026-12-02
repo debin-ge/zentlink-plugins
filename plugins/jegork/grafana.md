@@ -1,4 +1,4 @@
-Grafana shows your Grafana alerts in Paseo and lets you start an agent to investigate one. It also adds Grafana dashboards and alert rules as composer attachments. The author's repository marks this version as archived, with development moved to a different repository.
+Grafana shows your Grafana alerts in Zentlink and lets you start an agent to investigate one. It also adds Grafana dashboards and alert rules as composer attachments. The author's repository marks this version as archived, with development moved to a different repository.
 
 ## Setup
 
@@ -10,8 +10,8 @@ The plugin itself only reads: it runs `gcx` to list alerts, rules and dashboards
 
 An investigation or an attachment puts alert or dashboard details into a message, such as labels, annotations, queries and descriptions, and that message goes to the agent's model provider.
 
-The investigation agent is an ordinary Paseo agent with your permissions, and it can run `gcx` itself, including commands that change Grafana. The prompt asks it not to change alert rules or dashboards, but nothing enforces that.
+The investigation agent is an ordinary Zentlink agent with your permissions, and it can run `gcx` itself, including commands that change Grafana. The prompt asks it not to change alert rules or dashboards, but nothing enforces that.
 
-Requires Paseo 0.8.0-beta.1 or later.
+Requires Zentlink 0.8.0-beta.1 or later.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/paseo-grafana).*

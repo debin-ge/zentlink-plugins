@@ -20,6 +20,6 @@
   "reviewedAt": "2026-09-13",
   "listing": {
     "media": [],
-    "description": "Shows Grafana alerts in Paseo and starts an agent to investigate one."
+    "description": "Shows Grafana alerts in Zentlink and starts an agent to investigate one."
   }
 }

@@ -56,7 +56,7 @@ for (const detail of details) {
 const publishedIds = new Set(details.map((detail) => detail.id));
 const index: PublishedIndex = {
   schemaVersion: 1,
-  registry: { name: "Zentic plugins", url: process.env.REGISTRY_URL ?? "https://plugins.zentic.sh" },
+  registry: { name: "Zentlink plugins", url: process.env.REGISTRY_URL ?? "https://plugins.zentic.sh" },
   generatedAt: new Date().toISOString(),
   categories,
   featured: featured.filter((id) => publishedIds.has(id)),

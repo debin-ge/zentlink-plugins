@@ -1,4 +1,4 @@
-Adds a **Be concise** page, workspace panel and composer pill to Paseo for [be-concise](https://github.com/yannelli/be-concise), a Claude Code and Codex plugin whose hooks reject or flag wordy agent edits. Requires Paseo 0.9.0 or later and be-concise 0.7.0 or later on the daemon host.
+Adds a **Be concise** page, workspace panel and composer pill to Zentlink for [be-concise](https://github.com/yannelli/be-concise), a Claude Code and Codex plugin whose hooks reject or flag wordy agent edits. Requires Zentlink 0.9.0 or later and be-concise 0.7.0 or later on the daemon host.
 
 It shows be-concise's recorded hook decisions with their requests and responses, lets you turn enforcement off per workspace, edits be-concise's user and project configuration and its dictionary of flagged terms, and previews what a hook would decide without running a command or writing a file. It reads be-concise's saved activity and project records from the daemon's home directory.
 

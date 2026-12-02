@@ -1,8 +1,8 @@
-Continuity moves a task to another provider when the current one stops on a quota or rate-limit error. It creates a new agent on the next provider in a fallback chain, in the same workspace, and gives it a copy of the recent conversation so work continues. The old chat gets a transition card, and a workspace panel links the chats in the chain. Paseo 0.10.1 or later is required.
+Continuity moves a task to another provider when the current one stops on a quota or rate-limit error. It creates a new agent on the next provider in a fallback chain, in the same workspace, and gives it a copy of the recent conversation so work continues. The old chat gets a transition card, and a workspace panel links the chats in the chain. Zentlink 0.10.1 or later is required.
 
 ## Setup
 
-Open the plugin's page in Settings and set the fallback chain. The default is Codex then Claude, and each entry can name a model, mode, and thinking level. Automatic failover needs at least two entries, and each fallback provider must be configured and ready in Paseo. A transition always creates a new agent, because the plugin cannot change the provider of an existing one.
+Open the plugin's page in Settings and set the fallback chain. The default is Codex then Claude, and each entry can name a model, mode, and thinking level. Automatic failover needs at least two entries, and each fallback provider must be configured and ready in Zentlink. A transition always creates a new agent, because the plugin cannot change the provider of an existing one.
 
 ## When it switches
 
@@ -20,6 +20,6 @@ Optionally, you can name a separate summary provider and model. It receives the 
 
 Compact & move, and manual switches that request it, can write the handoff to `.paseo/continuity/` in the project instead. The folder ignores itself in git and the plugin does not delete the files.
 
-The plugin makes no network requests of its own. It runs in the Paseo daemon and can read agent timelines and create agents in their workspaces.
+The plugin makes no network requests of its own. It runs in the Zentlink daemon and can read agent timelines and create agents in their workspaces.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/paseo-continuity).*

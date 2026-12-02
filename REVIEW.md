@@ -1,6 +1,6 @@
 # Review policy
 
-The registry helps authors publish useful plugins and helps Zentic users install reviewed
+The registry helps authors publish useful plugins and helps Zentlink users install reviewed
 artifacts. Reviewers complete the listing work they can do themselves and check the artifact
 for malicious, deceptive, or seriously unsafe behavior. Ordinary submissions should move
 through to approval once concrete requirements are met.
@@ -139,12 +139,12 @@ Do not ask the maintainer to select or judge ordinary screenshots.
 
 ## Overview
 
-The overview helps someone decide whether to install the plugin inside Zentic. Installation
+The overview helps someone decide whether to install the plugin inside Zentlink. Installation
 is already provided by the listing page. Explain purpose, necessary setup, useful capabilities,
 data access, permissions and meaningful limitations. Setup for accounts, tokens or external
 tools belongs here; commands to install the plugin do not.
 
-Use the author's `OVERVIEW.md` shipped beside `zentic-plugin.json` when present.
+Use the author's `OVERVIEW.md` shipped beside `zentlink-plugin.json` when present.
 When it is absent, use `plugins/<owner>/<slug>.md` in the registry. If neither
 exists, write the registry overview using the README and verified review findings.
 Do not copy the README wholesale, invent behavior or require a new plugin release

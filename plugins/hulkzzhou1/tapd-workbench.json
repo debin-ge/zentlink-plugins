@@ -19,10 +19,10 @@
   "publishedAt": "2026-10-28T13:06:54Z",
   "reviewedAt": "2026-10-28T13:06:54Z",
   "listing": {
-    "description": "Browse TAPD stories, tasks and bugs, link them to Paseo agents, and submit approved comments, status changes and story field edits.",
+    "description": "Browse TAPD stories, tasks and bugs, link them to Zentlink agents, and submit approved comments, status changes and story field edits.",
     "translations": {
       "zh-CN": {
-        "description": "查看 TAPD 需求、任务和缺陷，关联 Paseo Agent，并提交经授权的评论、状态变更和需求字段修改。"
+        "description": "查看 TAPD 需求、任务和缺陷，关联 Zentlink Agent，并提交经授权的评论、状态变更和需求字段修改。"
       }
     }
   }

@@ -1,4 +1,4 @@
-Kubernetes adds a Kubernetes item to the Paseo sidebar: a panel for browsing clusters, with sortable and searchable resource tables, a detail drawer, pod logs, a Flux (GitOps) tab, and a command bar. You can attach a pod or workload to an agent's composer as context, or start a new agent from a resource with an editable instruction. Resource status, events and log tails become part of the agent prompt.
+Kubernetes adds a Kubernetes item to the Zentlink sidebar: a panel for browsing clusters, with sortable and searchable resource tables, a detail drawer, pod logs, a Flux (GitOps) tab, and a command bar. You can attach a pod or workload to an agent's composer as context, or start a new agent from a resource with an editable instruction. Resource status, events and log tails become part of the agent prompt.
 
 Nothing is configured out of the box. Add a cluster under Settings in the panel by giving it a kubeconfig. If no config exists, the panel offers kubeconfigs it finds under `~/.kube` and `~/.config/kubernetes-mcp`. Cluster config is stored in `~/.config/paseo-k8s/clusters.json`.
 

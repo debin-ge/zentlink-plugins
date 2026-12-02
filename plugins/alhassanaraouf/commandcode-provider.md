@@ -1,8 +1,8 @@
-Command Code adds the Command Code coding agent as a Paseo provider. It runs the installed CLI through ACP, streaming messages, reasoning, tool calls, usage and costs into Paseo. Questions and permission requests are shown in the conversation, and images are forwarded to the CLI.
+Command Code adds the Command Code coding agent as a Zentlink provider. It runs the installed CLI through ACP, streaming messages, reasoning, tool calls, usage and costs into Zentlink. Questions and permission requests are shown in the conversation, and images are forwarded to the CLI.
 
 ## Setup
 
-Use Paseo 0.8.0 or newer and a Command Code CLI that supports `commandcode acp`. Install and sign in to the CLI separately on the daemon host with `commandcode login`. The default executable is `commandcode`, or `cmdc` on Windows. Change it in the plugin settings or set `COMMANDCODE_CLI_COMMAND` on the daemon; the daemon environment takes priority. An agent-level override no longer selects the executable.
+Use Zentlink 0.8.0 or newer and a Command Code CLI that supports `commandcode acp`. Install and sign in to the CLI separately on the daemon host with `commandcode login`. The default executable is `commandcode`, or `cmdc` on Windows. Change it in the plugin settings or set `COMMANDCODE_CLI_COMMAND` on the daemon; the daemon environment takes priority. An agent-level override no longer selects the executable.
 
 ## Permissions and data
 

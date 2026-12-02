@@ -7,10 +7,10 @@ Runtime Radar lists the listening TCP ports and Docker containers on the daemon 
 ## Control and access
 
 - **Process actions:** Stop sends SIGTERM and Force kill sends SIGKILL to a listening process. **Container actions:** Stop and Restart run `docker stop` and `docker restart`. Each action asks for confirmation first.
-- These actions apply to any listening process or container on the host that the daemon's user can affect, and not only to ones started from Paseo workspaces. The daemon refuses Paseo's own processes.
+- These actions apply to any listening process or container on the host that the daemon's user can affect, and not only to ones started from Zentlink workspaces. The daemon refuses Zentlink's own processes.
 - The **Allow actions** setting (on by default) hides the action buttons in the app. The daemon does not check it, so it is not a security boundary.
-- The plugin reads by running `lsof` and `docker ps` and by listing your Paseo workspaces and projects. It makes no network requests and downloads or installs nothing.
+- The plugin reads by running `lsof` and `docker ps` and by listing your Zentlink workspaces and projects. It makes no network requests and downloads or installs nothing.
 
-Requires Paseo 0.8.0 or later.
+Requires Zentlink 0.8.0 or later.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/runtime-radar).*

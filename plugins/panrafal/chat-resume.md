@@ -1,4 +1,4 @@
-Adds composer pills to agents that stopped before finishing, so you can pick the work back up. It requires Paseo 0.7.2 or newer.
+Adds composer pills to agents that stopped before finishing, so you can pick the work back up. It requires Zentlink 0.7.2 or newer.
 
 Detection is heuristic. A pill appears on an idle or errored agent when its last turn hit a provider usage limit (including a turn that ended with no output at all) or stopped mid-work without saying why. Agents waiting on a permission request get no pill, and neither does a turn whose last tool call was cancelled, which reads as a deliberate interruption. After a quota stop you can continue the same agent, schedule it to continue shortly after the limit renews, or hand the work to a new agent on another provider or model. A turn that stopped mid-work gets a single Continue pill.
 

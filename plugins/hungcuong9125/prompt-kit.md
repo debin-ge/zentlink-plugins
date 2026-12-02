@@ -4,7 +4,7 @@ The bundled **General** action instructs the model to turn a draft into a clear 
 
 ## Setup
 
-Paseo 0.9.0 or newer. In the plugin's settings, choose how the rewrite runs:
+Zentlink 0.9.0 or newer. In the plugin's settings, choose how the rewrite runs:
 
 - **Provider CLI, current agent model** (default): the agent's own provider CLI (`claude`, `codex`, `opencode` or `pi`), which must be on the daemon's `PATH`, runs headlessly with the model the composer shows.
 - **Provider CLI, dedicated model**: a provider and model you choose.

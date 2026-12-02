@@ -1,9 +1,9 @@
-Launchd Jobs schedules shell commands on a Mac through launchd. You create a job from a name, a command, an optional working directory, and a cron expression or fixed interval, and the plugin installs it as a LaunchAgent. launchd runs it whether or not Paseo is open. The **Scheduled jobs** screen, opened from the sidebar shows each job's status, recent runs with exit codes, and its log, and can run a job immediately. The sidebar badge shows how many jobs are failing; press it for a list and choose a job to see its last run.
+Launchd Jobs schedules shell commands on a Mac through launchd. You create a job from a name, a command, an optional working directory, and a cron expression or fixed interval, and the plugin installs it as a LaunchAgent. launchd runs it whether or not Zentlink is open. The **Scheduled jobs** screen, opened from the sidebar shows each job's status, recent runs with exit codes, and its log, and can run a job immediately. The sidebar badge shows how many jobs are failing; press it for a list and choose a job to see its last run.
 
 Requirements:
 
-- Paseo 0.11.0 or newer.
-- The daemon must run on macOS in your login session. On Linux the plugin loads but reports it is unsupported. The Paseo app can be on any device.
+- Zentlink 0.11.0 or newer.
+- The daemon must run on macOS in your login session. On Linux the plugin loads but reports it is unsupported. The Zentlink app can be on any device.
 
 Behavior to know:
 

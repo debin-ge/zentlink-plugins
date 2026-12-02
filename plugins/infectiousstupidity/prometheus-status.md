@@ -8,8 +8,8 @@ You need a Prometheus server that the daemon machine can reach and that scrapes 
 
 ## Access
 
-The daemon sends read-only queries to the configured Prometheus URL, following any redirects, and does not connect to GPU hosts itself. Settings are saved in `paseo-prometheus-status.json` in the Paseo home directory, outside the plugin's own storage. The plugin creates that file with empty defaults when it loads.
+The daemon sends read-only queries to the configured Prometheus URL, following any redirects, and does not connect to GPU hosts itself. Settings are saved in `paseo-prometheus-status.json` in the Zentlink home directory, outside the plugin's own storage. The plugin creates that file with empty defaults when it loads.
 
-Requires Paseo 0.8.0 or later.
+Requires Zentlink 0.8.0 or later.
 
 *This plugin entry was imported from [paseo.cafe](https://paseo.cafe/plugins/paseo-prometheus-status).*

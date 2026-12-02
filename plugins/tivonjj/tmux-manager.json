@@ -18,7 +18,7 @@
   "reviewedAt": "2026-11-07T11:01:07Z",
   "listing": {
     "name": "Tmux manager",
-    "description": "List tmux sessions on your Paseo host, attach through a terminal, create new sessions, and close sessions after confirmation.",
+    "description": "List tmux sessions on your Zentlink host, attach through a terminal, create new sessions, and close sessions after confirmation.",
     "media": [
       "https://raw.githubusercontent.com/TivonJJ/paseo-plugin-tmux-manager/24fb2bb24d19f5fce08c7d162b4f1ef874c0aae8/showcase/sc1.JPG"
     ]

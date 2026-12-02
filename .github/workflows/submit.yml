@@ -38,7 +38,7 @@ jobs:
           node-version: 22
       - name: Configure author and ensure the label exists
         run: |
-          git config user.name "zentic-plugins[bot]"
+          git config user.name "zentlink-plugins[bot]"
           git config user.email "plugins@zentic.sh"
           gh label create submission --color 0E8A16 --description "Plugin submission" --force
           gh label create needs-maintainer --color D93F0B --description "Requires a maintainer decision" --force

@@ -6,7 +6,7 @@ The plugin also lets one session coordinate another that already exists in the s
 
 Setup and requirements:
 
-- It works with Claude agents only, and needs Paseo 0.14.0 or later.
+- It works with Claude agents only, and needs Zentlink 0.14.0 or later.
 - Sessions that were already open pick up the new tools the next time they reload, which happens before their next message once the plugin is enabled.
 - The card labels are in Spanish.
 

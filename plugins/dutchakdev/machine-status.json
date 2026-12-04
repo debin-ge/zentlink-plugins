@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-plugin-machine-status",
-    "version": "0.5.0",
-    "resolved": "https://registry.npmjs.org/paseo-plugin-machine-status/-/paseo-plugin-machine-status-0.5.0.tgz",
-    "integrity": "sha512-msIZ6M23aYsJf7niXQI8cpCaHOrY2Os9bUW2v9pWnouy+8PW2GMc/gHPP3DEEQZ4YRkmcTW0TXknpx6ZjRlDow=="
+    "version": "0.6.0",
+    "resolved": "https://registry.npmjs.org/paseo-plugin-machine-status/-/paseo-plugin-machine-status-0.6.0.tgz",
+    "integrity": "sha512-BZ6jVwQS0TVQh8Cmy3RG+uFFJIgtNGCWBbJVBU9F36ZsTNU4Gf3R7mmjZr6curWaBoikVA08pVEa9EtJU5zuOQ=="
   },
   "repository": {
     "url": "https://github.com/dutchakdev/paseo-plugin-machine-status",
-    "commit": "bbaa6260658f592ae4933b5cc966d8ddf8cae4bc"
+    "commit": "6d52cdd8c4196f76fb29574d5ab463b9a130a4f3"
   },
   "categories": [
     "daemon-management",
@@ -18,7 +18,7 @@
   "submittedAt": "2026-10-15T18:15:32Z",
   "submittedBy": "dutchakdev",
   "publishedAt": "2026-10-22T14:02:57Z",
-  "reviewedAt": "2026-11-24T19:10:38Z",
+  "reviewedAt": "2026-12-04T23:58:28Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/dutchakdev/paseo-plugin-machine-status/623eff7da45763537742bd7f7ea749213f85b05f/docs/banner.png",

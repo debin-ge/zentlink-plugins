@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-unit-test-pulse",
-    "version": "1.1.1",
-    "resolved": "https://registry.npmjs.org/paseo-unit-test-pulse/-/paseo-unit-test-pulse-1.1.1.tgz",
-    "integrity": "sha512-IamrBIYaZTEb265NgWsPbKQ/fTy/x+QHgYRCzLdGxk/RJLZgIvGeXFKCMcsNGaLtFKs/xNR5xi3XUA+OMDonew=="
+    "version": "1.1.3",
+    "resolved": "https://registry.npmjs.org/paseo-unit-test-pulse/-/paseo-unit-test-pulse-1.1.3.tgz",
+    "integrity": "sha512-Yf7T5RyJD7usVK5WWbd0oomKOq9BMi6Uot4PfTmSHgNmNLJ+MxzVm0AfIoNwK/X64jd0Y4iFCZjZYeOcBsIShw=="
   },
   "repository": {
     "url": "https://github.com/mbranicky/unit-test-pulse",
-    "commit": "18e0ab63cb0dc2bada251ca61b8d9411786c2620"
+    "commit": "ae1bcc1e19b3e2a8eca8dded5f5a4d3e8259efc6"
   },
   "categories": [
     "sidebar",
@@ -18,5 +18,5 @@
   "submittedAt": "2026-10-20T09:33:21Z",
   "submittedBy": "mbranicky",
   "publishedAt": "2026-10-20T09:40:04Z",
-  "reviewedAt": "2026-11-16T16:35:01Z"
+  "reviewedAt": "2026-12-04T06:03:31Z"
 }

@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-cypress-pulse",
-    "version": "1.4.1",
-    "resolved": "https://registry.npmjs.org/paseo-cypress-pulse/-/paseo-cypress-pulse-1.4.1.tgz",
-    "integrity": "sha512-dOEAIijT2lcbhYXrLpHAdTukGaRADnY/dYBP3Q3B5i4PJaaqEbv8/jz1LKWceC1jV98PaNVVqZK9aIy+POzk3g=="
+    "version": "1.4.4",
+    "resolved": "https://registry.npmjs.org/paseo-cypress-pulse/-/paseo-cypress-pulse-1.4.4.tgz",
+    "integrity": "sha512-scBUFcJvw1cP6j3Y/Va3ozzyj0lkGJFhBCrzQEkdX438c3hi82YpzebaxEelKh6jB6Gg0q1Y0eC+AbFNeNXCSg=="
   },
   "repository": {
     "url": "https://github.com/mbranicky/cypress-pulse",
-    "commit": "85c99e69411ee5926f1f3350a79ba95b0aea3ce6"
+    "commit": "bfb1ac0b4a98f7102531da1a787f72c821494936"
   },
   "categories": [
     "sidebar",
@@ -18,5 +18,5 @@
   "submittedAt": "2026-10-16T13:58:05Z",
   "submittedBy": "mbranicky-doxee",
   "publishedAt": "2026-10-16T16:17:37Z",
-  "reviewedAt": "2026-11-16T13:48:09Z"
+  "reviewedAt": "2026-12-05T00:00:13Z"
 }

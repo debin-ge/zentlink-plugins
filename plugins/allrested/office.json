@@ -3,12 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-office",
-    "version": "0.2.12",
-    "resolved": "https://registry.npmjs.org/paseo-office/-/paseo-office-0.2.12.tgz",
-    "integrity": "sha512-ZHPulhW1ISFwHUHY5yd6k/ac2+YBA560MVpOb+JzjjCY+1/B0W7lDgfGwXTO9Za5dtIS7TYJlRCUZ/E2YNy86Q=="
+    "version": "0.6.2",
+    "resolved": "https://registry.npmjs.org/paseo-office/-/paseo-office-0.6.2.tgz",
+    "integrity": "sha512-4crZMzEFt1EPJsZJxI36lh1GSDHkZJ/isGBmv3RE8aaDlNWeLb6Fc7ghtQ/xsZ9ounBdNU5IXX575AUWVZQVeg=="
   },
   "repository": {
-    "url": "https://github.com/allrested/paseo-office"
+    "url": "https://github.com/allrested/paseo-office",
+    "commit": "fe69942c1079c17052b24b842a22bcf77ab11dd8"
   },
   "categories": [
     "extras"
@@ -16,7 +17,7 @@
   "submittedAt": "2026-11-19T02:04:22Z",
   "submittedBy": "allrested",
   "publishedAt": "2026-11-19T03:05:07Z",
-  "reviewedAt": "2026-11-24T03:22:21Z",
+  "reviewedAt": "2026-12-06T14:28:38Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/allrested/paseo-office/619d41a5100589efdec55ab373fed93fb7825d1d/docs/fullscreen-office.png"

@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "@stevecastaneda/paseo-progress",
-    "version": "1.14.7",
-    "resolved": "https://registry.npmjs.org/@stevecastaneda/paseo-progress/-/paseo-progress-1.14.7.tgz",
-    "integrity": "sha512-EqeHjmLVJ5zqlZxH3Q+V8DHk0EioDDz4/5OSvH9cr+uTVZ7GoBPODhY86cPu5uzhYnPnhawdjNqySOP4YqaOeg=="
+    "version": "1.20.3",
+    "resolved": "https://registry.npmjs.org/@stevecastaneda/paseo-progress/-/paseo-progress-1.20.3.tgz",
+    "integrity": "sha512-VHnJJrY1DhNg1KxuUltoZYbLN2n6+92t7MWBd5F+rdrQ9FXN359FQv1PXVcSU6k+Owo1Ty4k2Olhn5LslwumYQ=="
   },
   "repository": {
     "url": "https://github.com/stevecastaneda/paseo-plugins/tree/HEAD/progress"
@@ -16,5 +16,5 @@
   "submittedAt": "2026-09-29",
   "submittedBy": "stevecastaneda",
   "publishedAt": "2026-09-29",
-  "reviewedAt": "2026-11-14T08:03:42Z"
+  "reviewedAt": "2026-12-06T23:27:30Z"
 }

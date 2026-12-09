@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@ziptie-soft/paseo-plugin-local-decider",
-    "version": "3.1.0",
-    "resolved": "https://registry.npmjs.org/@ziptie-soft/paseo-plugin-local-decider/-/paseo-plugin-local-decider-3.1.0.tgz",
-    "integrity": "sha512-+9SmUfSv3eWlppERl3NpvGBqs9nd1HliB8L3104RjkxuJlAub8cjeg391RS7utkznb1zjePkfNT2IOSsjIxC4w=="
+    "version": "3.5.0",
+    "resolved": "https://registry.npmjs.org/@ziptie-soft/paseo-plugin-local-decider/-/paseo-plugin-local-decider-3.5.0.tgz",
+    "integrity": "sha512-iVsqC4xlot99tPpSSiGZJ905hLmFBfCdBxUBdEPkp0zVBnrighFIY6lHC2CIp2P0HWg8hoA7Nu0kxM8knfYFoA=="
   },
   "repository": {
     "url": "https://github.com/ziptie-soft/local-decider/tree/HEAD/packages/paseo-plugin",
-    "commit": "3d59a90558f5ffb508ab31a8085482eb854b384b"
+    "commit": "0930072e0683cc089002e444115bfe789b091ba4"
   },
   "categories": [
     "orchestration",
@@ -18,5 +18,5 @@
   "submittedAt": "2026-11-15T23:02:56Z",
   "submittedBy": "SkeLLLa",
   "publishedAt": "2026-11-16T04:06:51Z",
-  "reviewedAt": "2026-11-24T03:23:14Z"
+  "reviewedAt": "2026-12-09T19:05:46Z"
 }

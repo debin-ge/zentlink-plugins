@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@omercnet/paseo-top",
-    "version": "2.0.0",
-    "resolved": "https://registry.npmjs.org/@omercnet/paseo-top/-/paseo-top-2.0.0.tgz",
-    "integrity": "sha512-2ixld/Uqm7AU6Y4hXr4bhJN10YJ4O432oQAqOHf4zHtQjteeLqPfXBMmGWwZ3WD5UTrZ/9GXf3UvqImfJe343Q=="
+    "version": "3.0.0",
+    "resolved": "https://registry.npmjs.org/@omercnet/paseo-top/-/paseo-top-3.0.0.tgz",
+    "integrity": "sha512-I3MwJOnAYed3vQmYsHLw1eI1JqgqP2OsvSrUr5NiTNrZ9bv41h5cf2DkpkwfUHnhcC9uwNIsPHubEoTi8QOxug=="
   },
   "repository": {
     "url": "https://github.com/omercnet/paseo-plugins/tree/HEAD/top",
-    "commit": "daddcfc1fa3a46a9789d0d5131b1b8df29c26c22"
+    "commit": "62afa24e8195389811dcd39d1af34fed83d7dc4d"
   },
   "categories": [
     "sidebar",
@@ -18,5 +18,5 @@
   "submittedAt": "2026-10-18T06:32:51Z",
   "submittedBy": "omercnet",
   "publishedAt": "2026-10-18T06:32:51Z",
-  "reviewedAt": "2026-11-22T13:32:57Z"
+  "reviewedAt": "2026-12-11T22:06:10Z"
 }

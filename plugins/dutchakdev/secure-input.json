@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-plugin-secure-input",
-    "version": "0.4.0",
-    "resolved": "https://registry.npmjs.org/paseo-plugin-secure-input/-/paseo-plugin-secure-input-0.4.0.tgz",
-    "integrity": "sha512-+y8jLeUffaLrSx5VgXlaZWiZgVAUrdui5skhyXlVaOLhM8u9+UQFfBTxyLoMHycEUWBsC4f0mTxG6qlQRomFlg=="
+    "version": "0.5.0",
+    "resolved": "https://registry.npmjs.org/paseo-plugin-secure-input/-/paseo-plugin-secure-input-0.5.0.tgz",
+    "integrity": "sha512-plxur1IRz8y47KtibwYtnuqqf4WcWVFkSpff3o0vhO2ErfF0n/UzHTBUXXVtslerKQH3JzVX/nWsELaV2kut+g=="
   },
   "repository": {
     "url": "https://github.com/dutchakdev/paseo-plugin-secure-input",
-    "commit": "84e70d2398694f1637c13b2bc4626a74ddf4b112"
+    "commit": "f7061d89de4d5317e6aec739e993da6a51241981"
   },
   "categories": [
     "utils"
@@ -17,7 +17,7 @@
   "submittedAt": "2026-10-28T12:01:16Z",
   "submittedBy": "dutchakdev",
   "publishedAt": "2026-10-28T12:01:16Z",
-  "reviewedAt": "2026-11-24T13:37:28Z",
+  "reviewedAt": "2026-12-14T22:49:08Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/dutchakdev/paseo-plugin-secure-input/c14fba0a86cdee422902009ecae4ae6d0b9b63d5/docs/preview.png"

@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@kelvicthrust/paseo-agent-productivity-hq",
-    "version": "1.1.5",
-    "resolved": "https://registry.npmjs.org/@kelvicthrust/paseo-agent-productivity-hq/-/paseo-agent-productivity-hq-1.1.5.tgz",
-    "integrity": "sha512-fMmIN1zBi7pa+JWn0QFYnaK+fwNliwUuEaxr6X4frmHf/afywK7m7QL3PIOq3i6qIKFjJ0qIc+Tk+5N641lxUQ=="
+    "version": "1.8.0",
+    "resolved": "https://registry.npmjs.org/@kelvicthrust/paseo-agent-productivity-hq/-/paseo-agent-productivity-hq-1.8.0.tgz",
+    "integrity": "sha512-lEF2beeGtlKyB8rjAO8yIJkHSDvNxTnawK0QGv4IIWlLhGj1/TJJxWPNmNNFYXSDtYJnnrCKjb5diChhB7h16A=="
   },
   "repository": {
     "url": "https://github.com/kelvicthrust/agent-productivity-hq",
-    "commit": "31992e7b9dc439e623f4c6bf28b8178275b53b36"
+    "commit": "1f4efa54eb5e9d74a9998b8afd614c560ad185cc"
   },
   "categories": [
     "sidebar"
@@ -17,5 +17,5 @@
   "submittedAt": "2026-11-20T08:44:57Z",
   "submittedBy": "kelvicthrust",
   "publishedAt": "2026-11-20T10:06:47Z",
-  "reviewedAt": "2026-11-25T01:28:31Z"
+  "reviewedAt": "2026-12-14T22:50:05Z"
 }

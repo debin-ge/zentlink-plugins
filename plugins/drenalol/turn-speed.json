@@ -3,9 +3,9 @@
   "artifact": {
     "kind": "npm",
     "package": "paseo-turn-speed",
-    "version": "1.4.1",
-    "resolved": "https://registry.npmjs.org/paseo-turn-speed/-/paseo-turn-speed-1.4.1.tgz",
-    "integrity": "sha512-vbWAPcbRakW4rNH0byBmbZVy+CacOuErdPGEkhQQdlWsEzkbgslFgSTutQVm8gCOvskPMjfBMje5+mO/m9JQ3A=="
+    "version": "1.5.1",
+    "resolved": "https://registry.npmjs.org/paseo-turn-speed/-/paseo-turn-speed-1.5.1.tgz",
+    "integrity": "sha512-ibj8xyEca4Z7ptYssGvqaj3mWujy4Of/7Z6ayusQt/zHjP1TJ2jZCsy5AnGwja2qBIp60uBAAGtIzslf57h0gg=="
   },
   "repository": {
     "url": "https://github.com/Drenalol/paseo-turn-speed"
@@ -17,7 +17,7 @@
   "submittedAt": "2026-10-15T09:38:49Z",
   "submittedBy": "Drenalol",
   "publishedAt": "2026-10-15T09:47:11Z",
-  "reviewedAt": "2026-11-22T13:26:33Z",
+  "reviewedAt": "2026-12-16T16:01:12Z",
   "listing": {
     "media": [
       "https://raw.githubusercontent.com/Drenalol/paseo-turn-speed/f8dae365f6339caa14265d6399d3f30ebec5f26b/images/desktop-popover.png",

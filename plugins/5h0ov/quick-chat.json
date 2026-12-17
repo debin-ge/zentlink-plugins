@@ -3,13 +3,13 @@
   "artifact": {
     "kind": "npm",
     "package": "@5h0ov/paseo-quick-chat",
-    "version": "0.2.0",
-    "resolved": "https://registry.npmjs.org/@5h0ov/paseo-quick-chat/-/paseo-quick-chat-0.2.0.tgz",
-    "integrity": "sha512-9LPz9hF4qzfKpsUdSmw2bHAB/WkMSuA7PzlGzU/Xal9ZHNFPrZXw0tWOI0YykdPJHJlfUrtOuK7aX5eUu6r8cQ=="
+    "version": "0.5.1",
+    "resolved": "https://registry.npmjs.org/@5h0ov/paseo-quick-chat/-/paseo-quick-chat-0.5.1.tgz",
+    "integrity": "sha512-DFKeGHwbqrEf/Fa9DbonIr+OtkGvfAaznqjcNb6Hhj1MkaJu/txRDpBZ7HsMrP1kAuRNP0jEEmsgBCbhyQW8dQ=="
   },
   "repository": {
     "url": "https://github.com/5h0ov/paseo-quick-chat",
-    "commit": "430e9241634f6f5751b942700a911887329f4938"
+    "commit": "b659fd10cae75e9be62f5d976ac233017ef29014"
   },
   "categories": [
     "workspaces",
@@ -18,5 +18,5 @@
   "submittedAt": "2026-11-20T16:06:07Z",
   "submittedBy": "5h0ov",
   "publishedAt": "2026-11-20T16:06:07Z",
-  "reviewedAt": "2026-11-20T16:06:07Z"
+  "reviewedAt": "2026-12-17T11:43:23Z"
 }
